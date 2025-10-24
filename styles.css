@@ -1,2 +1,17 @@
+.holder {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 20px;
+  gap: 20px; /* Optional: adds spacing between rows */
+}
+
+.item {
+  flex: 1 1 150px; /* Allows items to grow/shrink but keeps minimum width */
+  background-color: #e0e0e0;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
 
 /* Your CSS Code here. */
